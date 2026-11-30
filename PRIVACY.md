@@ -57,7 +57,7 @@ The Cladex program keeps its configuration, the list of approved phones (with th
 
 ## Permissions
 
-- network: lets the app reach the Cladex program on your computers (addresses ending in .ts.net).
+- network: lets the app reach the Cladex program on your computers (addresses ending in .ts.net). The Settings page also has a Support button that opens https://ko-fi.com, a third-party site, in the browser; the app sends nothing to it.
 - g2-microphone: lets the app record your voice, only while you hold the touchpad to dictate.
 
 ## Revoking a phone and deleting data
