@@ -2,6 +2,18 @@
 
 What changed in each version of Cladex, newest first.
 
+## 0.1.11 - 2026-11-30
+
+- Cladex keeps one dispatcher: a stray session in its folder no longer takes its place.
+- The state of the dispatcher is visible on the computer: asleep, several sessions, or an expensive model.
+- The session list on the phone tells what a working session is doing and shows your last request.
+- Placeholder names are gone from the session list.
+- Cladex shows how full the Claude 5 hour and 7 day limits are, before the first refusal. See it with `cladex status`.
+- To stop reading the Claude limits, run `cladex limits off`.
+- Skill bodies, compaction summaries, hook notes and service text are marked, so the phone no longer shows them as your message.
+- The list of sessions follows the last real message, not a rename or a wake.
+- Codex that Cladex finds connects by itself, also after a restart: no separate step to turn it on for the glasses.
+
 ## 0.1.10 - 2026-11-25
 
 - On Mac, Cladex now connects ChatGPT directly to the shared Codex service as soon as it is ready.
