@@ -2,7 +2,7 @@
 
 [English](README.md) | [Русский](README.ru.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | [日本語](README.ja.md) | **한국어**
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/cladex)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vsiioky)
 
 Cladex는 내 컴퓨터에서 일하는 AI 에이전트를 Even G2 안경으로 보면서 조작하는 리모컨이에요.
 
@@ -138,4 +138,4 @@ Cladex의 소스 코드는 공개하지 않아요. Cladex는 독립적인 프로
 
 ## Cladex 후원하기
 
-Cladex는 무료이고 앞으로도 무료예요. 도움이 되었다면 개발을 후원할 수 있어요: ko-fi.com/cladex.
+Cladex는 무료이고 앞으로도 무료예요. 도움이 되었다면 개발을 후원할 수 있어요: ko-fi.com/vsiioky.

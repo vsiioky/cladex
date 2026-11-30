@@ -2,7 +2,7 @@
 
 [English](README.md) | **Русский** | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/cladex)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vsiioky)
 
 Cladex - пульт для ИИ-агентов, которые работают на ваших компьютерах, с показом на очках Even G2.
 
@@ -138,4 +138,4 @@ irm https://github.com/vsiioky/cladex/releases/latest/download/install.ps1 | iex
 
 ## Поддержать Cladex
 
-Cladex бесплатный и таким останется. Если он вам пригодился, разработку можно поддержать: ko-fi.com/cladex.
+Cladex бесплатный и таким останется. Если он вам пригодился, разработку можно поддержать: ko-fi.com/vsiioky.

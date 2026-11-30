@@ -2,7 +2,7 @@
 
 [English](README.md) | [Русский](README.ru.md) | **Deutsch** | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/cladex)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vsiioky)
 
 Cladex ist eine Fernbedienung für die KI-Agenten, die auf Ihren eigenen Computern arbeiten, angezeigt auf der Even G2 Brille.
 
@@ -138,4 +138,4 @@ Der Quellcode von Cladex ist nicht veröffentlicht. Cladex ist unabhängig und s
 
 ## Cladex unterstützen
 
-Cladex ist kostenlos und bleibt es. Wenn es Ihnen hilft, können Sie seine Entwicklung unterstützen: ko-fi.com/cladex.
+Cladex ist kostenlos und bleibt es. Wenn es Ihnen hilft, können Sie seine Entwicklung unterstützen: ko-fi.com/vsiioky.

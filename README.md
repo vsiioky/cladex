@@ -2,7 +2,7 @@
 
 **English** | [Русский](README.ru.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/cladex)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vsiioky)
 
 Cladex is a remote control for the AI agents that work on your own computers, shown on the Even G2 glasses.
 
@@ -138,4 +138,4 @@ The source of Cladex is not published. Cladex is independent and is not affiliat
 
 ## Support Cladex
 
-Cladex is free and will stay free. If it helps you, you can support its development: ko-fi.com/cladex.
+Cladex is free and will stay free. If it helps you, you can support its development: ko-fi.com/vsiioky.

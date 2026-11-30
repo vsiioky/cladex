@@ -2,7 +2,7 @@
 
 [English](README.md) | [Русский](README.ru.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md) | [简体中文](README.zh-Hans.md) | **繁體中文** | [日本語](README.ja.md) | [한국어](README.ko.md)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/cladex)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vsiioky)
 
 Cladex 是一個遙控器，用 Even G2 眼鏡查看並控制在你自己的電腦上工作的 AI 代理程式。
 
@@ -138,4 +138,4 @@ Cladex 的原始碼不公開。Cladex 是獨立專案，與 Anthropic、OpenAI�
 
 ## 支持 Cladex
 
-Cladex 是免費的，而且會一直免費。如果它對你有幫助，你可以支持它的開發：ko-fi.com/cladex。
+Cladex 是免費的，而且會一直免費。如果它對你有幫助，你可以支持它的開發：ko-fi.com/vsiioky。

@@ -2,6 +2,10 @@
 
 What changed in each version of Cladex, newest first.
 
+## 0.1.14 - 2026-11-30
+
+- The link to support Cladex is now ko-fi.com/vsiioky.
+
 ## 0.1.13 - 2026-11-30
 
 - After the Mac program is updated, the background service now updates with it: no click on "Update the service" is needed.

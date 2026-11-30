@@ -2,7 +2,7 @@
 
 [English](README.md) | [Русский](README.ru.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | **Español** | [Italiano](README.it.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/cladex)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vsiioky)
 
 Cladex es un mando a distancia para los agentes de IA que trabajan en sus propios equipos, mostrado en las gafas Even G2.
 
@@ -138,4 +138,4 @@ El código fuente de Cladex no está publicado. Cladex es independiente y no est
 
 ## Apoyar Cladex
 
-Cladex es gratuito y lo seguirá siendo. Si le resulta útil, puede apoyar su desarrollo: ko-fi.com/cladex.
+Cladex es gratuito y lo seguirá siendo. Si le resulta útil, puede apoyar su desarrollo: ko-fi.com/vsiioky.

@@ -2,7 +2,7 @@
 
 [English](README.md) | [Русский](README.ru.md) | [Deutsch](README.de.md) | **Français** | [Español](README.es.md) | [Italiano](README.it.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/cladex)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vsiioky)
 
 Cladex est une télécommande pour les agents d’IA qui travaillent sur vos propres ordinateurs, affichée sur les lunettes Even G2.
 
@@ -138,4 +138,4 @@ Le code source de Cladex n’est pas publié. Cladex est indépendant et n’est
 
 ## Soutenir Cladex
 
-Cladex est gratuit et le restera. S’il vous aide, vous pouvez soutenir son développement : ko-fi.com/cladex.
+Cladex est gratuit et le restera. S’il vous aide, vous pouvez soutenir son développement : ko-fi.com/vsiioky.

@@ -2,7 +2,7 @@
 
 [English](README.md) | [Русский](README.ru.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | **日本語** | [한국어](README.ko.md)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/cladex)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vsiioky)
 
 Cladexは、ご自分のコンピュータで動くAIエージェントを、Even G2グラスに映して操作するリモコンです。
 
@@ -138,4 +138,4 @@ Cladexのソースコードは公開していません。Cladexは独立した�
 
 ## Cladexを支援する
 
-Cladexは無料で、これからも無料です。お役に立ちましたら、開発を支援していただけます: ko-fi.com/cladex。
+Cladexは無料で、これからも無料です。お役に立ちましたら、開発を支援していただけます: ko-fi.com/vsiioky。
