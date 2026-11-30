@@ -2,6 +2,14 @@
 
 What changed in each version of Cladex, newest first.
 
+## 0.1.12 - 2026-11-30
+
+- The switch "Codex in the ChatGPT app" is removed for now: with it on, the ChatGPT app did not start.
+- `cladex bridge on` is refused. `cladex bridge off` and `cladex bridge status` work as before.
+- A bridge that was already on keeps its switch in Settings, only to turn it off.
+- ChatGPT and the glasses see the same Codex sessions; a turn from the glasses shows in an open ChatGPT session once reopened.
+- `cladex help` now says what `cladex dispatcher` does: list the dispatcher sessions and choose one.
+
 ## 0.1.11 - 2026-11-30
 
 - Cladex keeps one dispatcher: a stray session in its folder no longer takes its place.
