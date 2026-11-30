@@ -215,7 +215,7 @@ On Linux and Windows use the command. First `cladex update --print`, which only 
 
 Once a day Cladex asks GitHub for the latest release, unless the human turned that off. Turning it off (`cladex update check off`) and letting Cladex install new versions by itself (`cladex update auto on`) are choices of the human: STOP and ask the human before you run either, and say what the first one costs: fixes of security problems and bugs do not arrive, and nothing tells about a new version.
 
-On a Mac the Cladex program carries its own core, so `cladex update` refuses there. Run the install line of Step 3 again (a Mac needs Cladex quit first) with `--no-open`, repeat the Node.js lines of Step 3 (not `core install`), then run setup from the new program, which installs the new core and restarts the services:
+On a Mac the Cladex program carries its own core, so `cladex update` refuses there. Run the install line of Step 3 again (a Mac needs Cladex quit first) with `--no-open`: when Cladex is already set up, the line also moves the background service onto the new program (it prints "The background service was updated to this version of Cladex."; a failure there does not fail the install and says to open Cladex). The program does the same by itself when it is opened and finds its core newer than the one the service runs. Check with `cladex --version`. If that line says the service was not updated and you cannot open the window, repeat the Node.js lines of Step 3 (not `core install`), then run setup from the new program, which installs the new core and restarts the services:
 
 ```sh
 "$HOME/.g2-claude/runtime/current/bin/node" "$RES/core/cladex-cli.mjs" setup --yes

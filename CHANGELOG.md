@@ -2,6 +2,13 @@
 
 What changed in each version of Cladex, newest first.
 
+## 0.1.13 - 2026-11-30
+
+- After the Mac program is updated, the background service now updates with it: no click on "Update the service" is needed.
+- The install line does it too, also with `--no-open`: it prints one line of what happened and never fails the install for it.
+- If the update of the service fails, the window shows the reason and waits for "Try again" instead of repeating.
+- A service that is on the same or a higher version is left alone, and a service you stopped stays stopped.
+
 ## 0.1.12 - 2026-11-30
 
 - The switch "Codex in the ChatGPT app" is removed for now: with it on, the ChatGPT app did not start.
