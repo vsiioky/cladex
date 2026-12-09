@@ -2,6 +2,16 @@
 
 What changed in each version of Cladex, newest first.
 
+## 0.1.15 - 2026-12-09
+
+- Opening a session that is closed or not on Remote Control now shows what was said, read from this computer.
+- The switch that lets a phone start sessions that act without asking is now shown in `cladex status` and `cladex product list`.
+- The first setup asks about that switch, in `cladex setup` and in the first run of the Mac program.
+- The Mac program has the switch on the card of each AI agent.
+- When the Claude CLI sign-in has ended, the status says so and names the fix: `claude auth login` in a terminal.
+- Five days before that sign-in ends, the status and the Mac program say the date.
+- A phone is told whether the mode that acts without asking is open on the computer, and a refusal carries its code.
+
 ## 0.1.14 - 2026-11-30
 
 - The link to support Cladex is now ko-fi.com/vsiioky.
